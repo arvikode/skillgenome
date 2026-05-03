@@ -1,0 +1,42 @@
+export const color = {
+  brand: {
+    orange: '#C96442',
+    orangeStrong: '#B5523A',
+    orangeSoft: '#E48F75',
+    blue: '#2563EB',
+    blueStrong: '#1D4ED8',
+    green: '#059669',
+    purple: '#7C3AED',
+    red: '#DC2626',
+  },
+  ink: '#1A1814',
+  ink2: '#3D3833',
+  mute: '#6B6258',
+  line: '#E5DCD0',
+  paper: '#FAF6F1',
+  tint: {
+    cream: '#FDF6EC',
+    creamStrong: '#F8EAD2',
+    blue: '#EFF6FF',
+    blueStrong: '#DBEAFE',
+    green: '#ECFDF5',
+    greenStrong: '#D1FAE5',
+    peach: '#FFF1E8',
+    peachStrong: '#FFD9BF',
+    rose: '#FEF2F2',
+    roseStrong: '#FEE2E2',
+    violet: '#F5F3FF',
+    violetStrong: '#EDE9FE',
+  },
+} as const;
+
+export const fs = {
+  hero: '44px',
+  statNum: '36px',
+  callout: '22px',
+  sectionH: '22px',
+  subH: '18px',
+  body: '17px',
+  sub: '14px',
+  micro: '12px',
+} as const;

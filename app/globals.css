@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-orange: #c96442;
+  --brand-orange-strong: #b5523a;
+  --brand-orange-soft: #e48f75;
+  --brand-blue: #2563eb;
+  --brand-green: #059669;
+  --brand-purple: #7c3aed;
+  --brand-red: #dc2626;
+  --ink: #1a1814;
+  --ink-2: #3d3833;
+  --mute: #6b6258;
+  --line: #e5dcd0;
+  --paper: #faf6f1;
+  --tint-violet: #f5f3ff;
+  --tint-violet-strong: #ede9fe;
+  --tint-green: #ecfdf5;
+  --tint-green-strong: #d1fae5;
+  --tint-rose: #fef2f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Light glassmorphism background for the chat surface */
+.chat-surface {
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 0%, #dbeafe 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 90% 30%, #ede9fe 0%, transparent 60%),
+    linear-gradient(180deg, #fefefe 0%, #f7f7f9 100%);
+  background-attachment: fixed;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 220, 208, 0.6);
+}
+
+/* Streaming caret */
+.caret {
+  display: inline-block;
+  width: 0.45em;
+  height: 1em;
+  margin-left: 2px;
+  background: currentColor;
+  vertical-align: text-bottom;
+  border-radius: 1px;
+  animation: caret-blink 900ms steps(1) infinite;
+}
+
+@keyframes caret-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Focus ring used by all interactive primitives */
+.focus-ring:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Scrollbar polish */
+.scroll-pane {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+}
+
+.scroll-pane::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.scroll-pane::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.18);
+  border-radius: 4px;
+}
+
+.scroll-pane::-webkit-scrollbar-track {
+  background: transparent;
+}
